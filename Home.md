@@ -1,0 +1,1 @@
+Pagina principala a wiki-ului. Aici documentam ce o sa facem, de fiecare data cand e modificat ceva din functionalitatea de baza, ca sa nu ne mai batem capul cu documentatia fix inainte sa prezentam proiectul
