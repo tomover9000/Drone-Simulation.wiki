@@ -9,6 +9,6 @@ glShadeModel(GL_SMOOTH);
 glHint(GL_PERSPECTIVE_CORRECTION_HINT, GL_NICEST);
 ```
 <p>
-Pe langa `initWindow`, mai e un callback fara de care nu se afiseaza nimic:<br>
-`void Drone3D::reshape(GLFWwindow* window, int width, int height)`<br>
+Pe langa ```initWindow```, mai e un callback fara de care nu se afiseaza nimic:<br>
+```void Drone3D::reshape(GLFWwindow* window, int width, int height)```<br>
 Aici se seteaza dimensiunea viewport-ului si matricea perspectivei. Acum ca merge n-ar trebui sa mai modificam nimic la ea, eventual z-far sau z-near daca sunt ceva probleme cu taierea imaginii in departare
