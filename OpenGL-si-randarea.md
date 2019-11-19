@@ -13,7 +13,7 @@ Pe langa `initWindow`, mai e un callback fara de care nu se afiseaza nimic:<br>
 Aici se seteaza dimensiunea viewport-ului si matricea perspectivei. Acum ca merge n-ar trebui sa mai modificam nimic la ea, eventual z-far sau z-near daca sunt ceva probleme cu taierea imaginii in departare<br>
 > ### Viteza de rulare a OpenGL - chestie importanta
 > Daca aveti placa grafica **AMD** sau folositi integrata de la **Intel** nu e nevoie sa modificati nimic.<br>
-> Daca aveti doar **Nvidia** trevuie sa mergeti in Nvidia control panel -> Manage 3D settings -> Vertical Sync **OFF**. Daca nu faceti asta o sa mearga foarte incet refresh rate-ul ferestrei si o sa va intrebati de ce nu mai merge
+> Daca aveti doar **Nvidia** trevuie sa mergeti in Nvidia control panel -> Manage 3D settings -> Vertical Sync **OFF**. Daca nu faceti asta o sa mearga foarte incet refresh rate-ul ferestrei si o sa va intrebati de ce nu mai merge.<br> **EDIT:** daca se poate din optiuni dati VSync **Fast ** in loc de **Off** ca sa mearga mai repede si sa nu aveti nici screen tearing cand folositi in rest calculatorul
 
 ## Desenarea dronei
 ``` C++
