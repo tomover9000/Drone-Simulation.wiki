@@ -10,4 +10,4 @@ Axele dronei vin in felul urmator:
 - OY: fata-spate, in jurul axei asteia avem roll
 - OZ: usu-jos, in jurul asteia avem yaw
 - OX: stanga-dreapta, in jurul asteia avem pitch<br>
-![](https://imgur.com/i5Sg4fa)
+![](https://imgur.com/i5Sg4fa.png)
