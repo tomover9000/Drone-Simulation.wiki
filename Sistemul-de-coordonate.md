@@ -7,7 +7,7 @@ In OpenGL, axele vin in felul urmator:
 
 ## Axele dronei
 Axele dronei vin in felul urmator:
-- OY: fata-spate, in jurul axei asteia avem roll
-- OZ: usu-jos, in jurul asteia avem yaw
-- OX: stanga-dreapta, in jurul asteia avem pitch<br>
+- OY: sus-jos, in jurul ei e yaw
+- OZ: fata-spate, in jurul ei e roll
+- OX: stanga-dreapta, in jurul ei e pitch<br>
 ![](https://imgur.com/i5Sg4fa.png)
