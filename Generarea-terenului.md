@@ -1,0 +1,2 @@
+# Generarea initiala
+Cand clasa `TerrainInfo` e initalizata si se apeleaza `TerrainInfo.generateTerrain()` e populata matricea cu valori random intre 15 si 20. **Momentan terenul e generat cu rand() dar ar trebui implementat ceva zgomot organic (eg. Perlin Noise) ca sa para a teren si nu a cuburi aruncate aiurea**
